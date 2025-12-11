@@ -1,0 +1,5 @@
+student_id,student_name,student_department,student_semester,contact
+1,musa,IT,2,09876544321
+2,irfan,IT,8,23450987654
+
+1,jhon,Astrrolohy,7,98724098654
